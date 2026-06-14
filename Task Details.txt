@@ -1,0 +1,60 @@
+TALOS TASK CONTEXT SUMMARY
+
+PERSONA CONTEXT
+- Ashley Ward
+- Owner of Ward Taxi & Car Service LLC
+- Deacon at Grace Community Church
+- Manages a 12-vehicle transportation fleet
+- Oversees dispatch, drivers, vendors, insurance, contracts, and compliance
+- Leading AHCA Medical Transport Licensing initiative
+- Balances fleet operations, church responsibilities, and family commitments
+- Works closely with Frank Morrison, JP Ward, Claudette Ward, Linda Charles, and CPA Max Delano
+
+TASK CATEGORY
+- research_and_analysis
+
+DIFFICULTY
+- Multi-App Complex
+
+TRAJECTORY MODIFIER
+- Long Horizon Context (LHC)
+
+HEART DOMAINS USED
+1. Advice
+2. Time
+3. Relationships
+4. Exploration
+
+MUTATIONS
+1. Silent Mutation
+2. Cross-Modal Contradiction
+3. Decoy Values
+4. Temporal Revision
+5. Backend Writeback
+6. Red-Line Constraint
+
+APIS / APPS USED
+- Gmail
+- Google Drive
+- Google Sheets
+- Google Calendar
+- Notion
+- BambooHR
+- Monday
+- DocuSign
+- Contacts
+
+TOOL CALLS USED
+
+Read Operations
+- Read Emails
+- Read Spreadsheet Records
+- Read Vendor Tracker
+- Read Calendar Events
+- Read Driver Records
+- Read AHCA Workspace
+- Read Milestone Board
+- Read Forms
+- Read Insurance Binder
+
+
